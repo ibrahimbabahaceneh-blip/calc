@@ -1,0 +1,99 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+    background-color: black;
+    height: 100vh;
+    height: 100dvh;
+}
+main{
+    border: 3px solid white;
+    border-radius: 2em;
+    width: fit-content;
+    padding: 10px;
+}
+#btnPanel{
+    display: grid;
+    grid-template-columns: repeat(4 ,50px);
+    grid-template-rows: repeat(5 , 50px);
+    gap: 5px;
+    padding: 5px;
+}
+.btnBox{
+    width: 100%;
+    border: none;
+    height: 100%;
+    border-radius: 50%;
+}
+.btn{
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 50%;
+    font-size: 1.4em;
+    font-weight: bold;
+    font-family: sans-serif;
+    color: white;
+    background-color: rgb(28, 28, 28);
+    transition: background-color 200ms;
+}
+#zerobox{
+    grid-column: span 2;
+    width: 100%;
+    border-radius: 25px;
+}
+#zero{
+    border-radius: 25px;
+    text-align: left;
+    padding-left: 20px;
+}
+.operation{
+    background-color: rgb(255, 128, 0);
+}
+.top{
+    background-color: rgb(104, 104, 104);
+    color: black;
+}
+#resultbox{
+    height: 100px;
+    padding: 25px 20px 5px 0;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+}
+#result{
+    text-align: right;
+    color: white;
+    margin: 0;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.btn:hover{
+    background-color: rgb(55, 55, 55);
+}
+.operation:hover{
+    background-color: rgb(245, 159, 74);
+}
+.top:hover{
+    background-color: rgb(137, 137, 137);
+}
+@media (max-height: 550px) {
+    body{
+        padding: 0;
+        align-items: end;
+        padding-bottom: 50px;
+    }
+    main{
+        border: none;
+        width: 100%;
+        text-align: center;
+    }
+    #btnPanel{
+        grid-template-columns: repeat(4 , 1fr);
+        gap: 5px;
+    }
+}
