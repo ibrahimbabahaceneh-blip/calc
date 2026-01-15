@@ -81,7 +81,7 @@ main{
 .top:hover{
     background-color: rgb(137, 137, 137);
 }
-@media (max-height: 550px) {
+@media (max-height: 650px) {
     body{
         padding: 0;
         align-items: end;
@@ -96,4 +96,5 @@ main{
         grid-template-columns: repeat(4 , 1fr);
         gap: 5px;
     }
+
 }
